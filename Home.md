@@ -68,7 +68,7 @@ Overpopulation is not much of a problem.<sup>[[1]](https://www.youtube.com/watch
 Future people are much friendlier. Crime detection is better. Security systems are inexpensive.<sup>[[1]](https://www.youtube.com/watch?v=E_0YmieDeJU&t=1h49m20s)</sup>
 
 ### Homelessness
-Outside of the US, homelessness rises by 2/3 by 2030.<sup>[[1]](https://www.youtube.com/watch?v=E_0YmieDeJU&t=49m00s)</sup> Homelessness is decreasing in the US.<sup>[[1]](https://www.youtube.com/watch?v=E_0YmieDeJU&t=1h49m20s)</sup>
+Homelessness is decreasing in the US.<sup>[[1]](https://www.youtube.com/watch?v=E_0YmieDeJU&t=1h49m20s)</sup> Outside of the US, homelessness rises by 2/3 by 2030.<sup>[[1]](https://www.youtube.com/watch?v=E_0YmieDeJU&t=49m00s)</sup>
 
 ### Racism
 Native Americans are still oppressed. Lot of racism.<sup>[[1]](https://www.youtube.com/watch?v=E_0YmieDeJU&t=1h15m50s)</sup>
@@ -84,7 +84,7 @@ Radical Islamists still exist in 2030.<sup>[[1]](https://www.youtube.com/watch?v
 ### Korean War
 Leading up to the war, there are rising conflicts in 2018.<sup>[[1]](https://www.youtube.com/watch?v=E_0YmieDeJU&t=1h31m30s)</sup> North Korea becomes a huge threat.<sup>[[1]](https://www.youtube.com/watch?v=pdHuze0JLpM&t=7m40s)</sup>
 
-The next war, starting in 2020,<sup>[[1]](https://www.youtube.com/watch?v=E_0YmieDeJU&t=57m00s)[[2]](https://www.youtube.com/watch?v=E_0YmieDeJU&t=1h31m30s)</sup> will involve the major countries North Korea, South Korea, Japan, US, and China.<sup>[[1]](https://www.youtube.com/watch?v=E_0YmieDeJU&t=5m00s)</sup> North Korea will launch at least 1 nuclear weapon<sup>[[1]](https://www.youtube.com/watch?v=E_0YmieDeJU&t=1h14m50s)</sup> near North America and South America.<sup>[[1]](https://www.youtube.com/watch?v=E_0YmieDeJU&t=11m20s)[[2]](https://www.youtube.com/watch?v=E_0YmieDeJU&t=19m00s)</sup> Between 2023 and 2025, nukes start dropping.<sup>[[1]](https://www.youtube.com/watch?v=E_0YmieDeJU&t=1h31m30s)</sup> The war ends sometime between 2023 and 2025.<sup>[[1]](https://www.youtube.com/watch?v=E_0YmieDeJU&t=58m50s)</sup> North Korea doesn't win. China neither wins or loses. The US and South Korea win.<sup>[[1]](https://www.youtube.com/watch?v=E_0YmieDeJU&t=25m30s)</sup>
+The next war, starting in 2020,<sup>[[1]](https://www.youtube.com/watch?v=E_0YmieDeJU&t=57m00s)[[2]](https://www.youtube.com/watch?v=E_0YmieDeJU&t=1h31m30s)</sup> will involve the major countries North Korea, South Korea, Japan, US, and China.<sup>[[1]](https://www.youtube.com/watch?v=E_0YmieDeJU&t=5m00s)</sup> North Korea will launch at least 1 nuclear weapon<sup>[[1]](https://www.youtube.com/watch?v=E_0YmieDeJU&t=1h14m50s)</sup> near either North America or South America.<sup>[[1]](https://www.youtube.com/watch?v=E_0YmieDeJU&t=11m20s)[[2]](https://www.youtube.com/watch?v=E_0YmieDeJU&t=19m00s)</sup> Between 2023 and 2025, nukes start dropping.<sup>[[1]](https://www.youtube.com/watch?v=E_0YmieDeJU&t=1h31m30s)</sup> The war ends sometime between 2023 and 2025.<sup>[[1]](https://www.youtube.com/watch?v=E_0YmieDeJU&t=58m50s)</sup> North Korea doesn't win. China neither wins nor loses. The US and South Korea win.<sup>[[1]](https://www.youtube.com/watch?v=E_0YmieDeJU&t=25m30s)</sup>
 
 During the war, North Korea gets a disease outbreak, which makes it easier for the US and South Korea to win.<sup>[[1]](https://www.youtube.com/watch?v=E_0YmieDeJU&t=1h02m30s)</sup> Kim Jong-un was "dealt with".<sup>[[1]](https://www.youtube.com/watch?v=pdHuze0JLpM&t=10m00s)</sup>
 
