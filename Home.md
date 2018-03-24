@@ -68,7 +68,7 @@ Overpopulation is not much of a problem.<sup>[[1]](https://www.youtube.com/watch
 Future people are much friendlier. Crime detection is better. More security is non-expensive.<sup>[[1]](https://www.youtube.com/watch?v=E_0YmieDeJU&t=1h49m20s)</sup>
 
 ### Homelessness
-Homelessness rises by 2/3 by 2030.<sup>[[1]](https://www.youtube.com/watch?v=E_0YmieDeJU&t=49m00s)</sup> Homelessness decreasing.<sup>[[1]](https://www.youtube.com/watch?v=E_0YmieDeJU&t=1h49m20s)</sup>
+Outside of the US, homelessness rises by 2/3 by 2030.<sup>[[1]](https://www.youtube.com/watch?v=E_0YmieDeJU&t=49m00s)</sup> Homelessness is decreasing in the US.<sup>[[1]](https://www.youtube.com/watch?v=E_0YmieDeJU&t=1h49m20s)</sup>
 
 ### Racism
 Native Americans are still oppressed. Lot of racism.<sup>[[1]](https://www.youtube.com/watch?v=E_0YmieDeJU&t=1h15m50s)</sup>
