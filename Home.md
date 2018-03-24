@@ -212,7 +212,7 @@ Cellular age reversal research begins by 2030.<sup>[[1]](https://www.youtube.com
 More fatty foods, but people become more fit.<sup>[[1]](https://www.youtube.com/watch?v=E_0YmieDeJU&t=1h03m00s)</sup>
 
 ### Veganism
-Not much adoption of Veganism.<sup>[[1]](https://www.youtube.com/watch?v=E_0YmieDeJU&t=1h30m40s)</sup>
+Not much adoption of veganism.<sup>[[1]](https://www.youtube.com/watch?v=E_0YmieDeJU&t=1h30m40s)</sup>
 
 ## Games
 
